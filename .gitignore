@@ -1,0 +1,4 @@
+*.psd
+screenshot.png
+node_modules/
+.vercel/
